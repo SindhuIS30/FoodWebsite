@@ -1,0 +1,146 @@
+/* Overall container */
+.ProfileContainer {
+  background-color: #f7cdb6; /* soft pink */
+  min-height: 400px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+.ProfileContainer h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #FF6B6B;
+} 
+
+.ProfileContainer p {
+  margin-bottom: 20px;
+  font-size: 25px;
+  color: #FF6B6B; /* bright pink accent */
+}
+
+/* Card containing form fields */
+.Profile-card {
+  background-color:  #feebe0; /* slightly deeper pink */
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Labels */
+.Profile-card label {
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+/* Inputs */
+.Profile-card input {
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ffd9e8; /* light pink border */
+  background-color:  #f7cdb6; /* light pink */
+  margin-top: 5px;
+  outline: none;
+  font-size: 18px;
+}
+
+/* Buttons inside card */
+.Profile-card button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #FF6B6B; /* vibrant pink */
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.Profile-card button:hover {
+  background-color: #FF6B6B; /* darker pink */
+}
+
+/* Links / other buttons below card */
+.ProfileContainer > div > button,
+.ProfileContainer > div > a > button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  background-color: #FF6B6B;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.ProfileContainer > div > button:hover,
+.ProfileContainer > div > a > button:hover {
+  background-color: #FF6B6B;
+}
+
+/* Layout for buttons below card */
+.ProfileContainer > div > div {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+.Buttons Link button{
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    background-color: red;
+}
+.Buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.Buttons button {
+  background-color: #FF6B6B; /* vibrant pink */
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 8px rgba(255, 102, 179, 0.4);
+}
+
+.Buttons button:hover {
+  background-color:#FF6B6B ; /* darker pink */
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(255, 77, 166, 0.4);
+}
+
+.Buttons a {
+  text-decoration: none;
+}
+
+
+/* Optional: make inputs & buttons mobile-friendly */
+@media (max-width: 480px) {
+  .Profile-card {
+    padding: 20px;
+  }
+
+  .Profile-card input,
+  .Profile-card button,
+  .ProfileContainer > div > button {
+    width: 100%;
+  }
+}

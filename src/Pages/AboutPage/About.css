@@ -1,0 +1,91 @@
+/* ---------- Main Container ---------- */
+.about-container {
+  width: 85%;
+  margin: 40px auto;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+}
+
+/* ---------- Title ---------- */
+.about-title {
+  font-size: 42px;
+  font-weight: 700;
+  color: #ff6d00; /* Swiggy orange */
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+/* ---------- Top Section (Text + Carousel) ---------- */
+.Image-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  margin-bottom: 50px;
+}
+
+/* Text Content */
+.FoodContent {
+  flex: 1;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #444;
+  font-weight: 400;
+}
+
+/* Carousel Container */
+.FoodImages {
+  flex: 1;
+  max-width: 500px;
+}
+
+.FoodImages img {
+  width: 100%;
+  height: 330px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* ---------- Slick Carousel Dots Styling ---------- */
+.slick-dots li button:before {
+  font-size: 10px;
+  color: #ff6d00 !important;
+}
+
+.slick-dots li.slick-active button:before {
+  color: #000 !important;
+}
+
+/* ---------- Paragraph Styling ---------- */
+.about-text {
+  font-size: 20px;
+  color: #555;
+  line-height: 1.7;
+  margin: 20px 0;
+}
+
+.about-text strong {
+  color: #ff6d00;
+}
+
+.about-footer {
+  margin-top: 40px;
+  font-size: 18px;
+  color: #666;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 900px) {
+  .Image-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .FoodImages {
+    max-width: 100%;
+  }
+
+  .about-title {
+    text-align: center;
+  }
+}
